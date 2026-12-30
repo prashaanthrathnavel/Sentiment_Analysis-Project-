@@ -9,3 +9,5 @@
 5. Start the web service by running the following command on the terminal.
   'streamlit run streamlit_app.py'.
 6. The web service will open in your default browser where you can enter reviews and get sentiment prediction.   
+
+<img width="1207" height="750" alt="image" src="https://github.com/user-attachments/assets/3ba9ea66-0e0b-4e9d-95cc-9a1baac9f86d" />
